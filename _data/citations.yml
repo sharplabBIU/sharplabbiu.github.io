@@ -1,19 +1,19 @@
 # Google Scholar citation counts, keyed by Scholar article id (google_scholar_id in the .bib files).
 # Updated automatically by .github/workflows/update-citations.yml via bin/update_citations.py.
-updated: 2026-11-21
+updated: 2026-12-08
 counts:
-  'MAUkC_7iAq8C': 348
-  'u5HHmVD_uO8C': 225
+  'MAUkC_7iAq8C': 355
+  'u5HHmVD_uO8C': 226
   '1taIhTC69MYC': 116
-  'kw52XkFRtyQC': 64
+  'kw52XkFRtyQC': 65
   'owLR8QvbtFgC': 50
-  'WC9gN4BGCRcC': 39
+  'WC9gN4BGCRcC': 40
   'WC23djZS0W4C': 38
   'DBa1UEJaJKAC': 31
   'FiytvqdAVhgC': 21
   'hsZV8lGYWTMC': 18
+  'kWvqk_afx_IC': 18
   'prdVHNxh-e8C': 18
-  'kWvqk_afx_IC': 17
   '-95Q15plzcUC': 14
   'AXkvAH5U_nMC': 11
   'j7_hQOaDUrUC': 11
@@ -22,6 +22,7 @@ counts:
   'Br1UauaknNIC': 5
   'NDuN12AVoxsC': 5
   'IaI1MmNe2tcC': 2
+  '2l5NCbZemmgC': 0
   'WAzi4Gm8nLoC': 0
   'YsrPvlHIBpEC': 0
   'jFemdcug13IC': 0
