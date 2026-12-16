@@ -2378,12 +2378,14 @@ html.adv-open {
   img {
     display: block;
     width: 100%;
+    max-width: 100%; // (not the site's 80vw for all images, which falls short of the frame on phones)
     height: auto;
     border-radius: 9px;
   }
 
   &.in-row {
     position: static;
+    min-width: 0;
     max-width: 100%;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   }
@@ -2392,6 +2394,8 @@ html.adv-open {
 .adv-reveal-row {
   display: flex;
   flex: 0 0 100%;
+  min-width: 0; // no wider than the box, so a photo shrinks to fit it on phones
+  max-width: 100%;
   justify-content: center;
   padding-top: 0.5rem;
 }
