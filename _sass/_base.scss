@@ -2358,8 +2358,12 @@ $light-colours: (#ffc94d, #ff7a7a, #5df0a4, #7fd0ff, #c39bff, #ff8fc8);
   letter-spacing: 0.06em;
 }
 
-// The photo out of a light: beside the box, just above or below its light (clicks go through it to the lights); in the
-// box, on a line of its own under the row of lights. Only a click on its light puts it away
+// The photo out of a light: beside the box, just above or below its light; in the box, on a line of its own under the row
+// of lights. A click anywhere puts it away
+html.adv-open {
+  cursor: pointer;
+}
+
 .adv-reveal {
   position: fixed;
   z-index: 1030;
@@ -2370,7 +2374,6 @@ $light-colours: (#ffc94d, #ff7a7a, #5df0a4, #7fd0ff, #c39bff, #ff8fc8);
   border-radius: 14px;
   background-color: $card-color;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
-  pointer-events: none;
 
   img {
     display: block;

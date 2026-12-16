@@ -1,7 +1,7 @@
 // Lab Adventures (team page): a string of Christmas lights hung almost straight down either side of the box (on windows
 // with room there), with "Lab Adventures" written into the left one's cable at the top and a tiny light for each photo.
 // Nothing moves. A click on a light shows its photo (beside the box, just above or below the light; in the box, on
-// narrower windows, under the row of lights), and only another click on that light puts it away
+// narrower windows, under the row of lights), and a click anywhere (or Escape) puts it away
 (function () {
   'use strict';
 
@@ -158,6 +158,9 @@
     }
     light.classList.add('is-on');
     light.setAttribute('aria-expanded', 'true');
+    // (a pointer cursor over the whole page: it says a click anywhere closes the photo, and iPhones send clicks on plain
+    // text and background only where the cursor is one)
+    document.documentElement.classList.add('adv-open');
     out = { i: i, light: light, box: box, wide: wide.matches };
   }
 
@@ -166,6 +169,7 @@
     out.box.remove();
     out.light.classList.remove('is-on');
     out.light.setAttribute('aria-expanded', 'false');
+    document.documentElement.classList.remove('adv-open');
     out = null;
   }
 
@@ -177,6 +181,18 @@
       hide();
       if (!again) reveal(i);
     });
+  });
+
+  // So does a click anywhere else, the photo itself included, and Escape
+  document.addEventListener(
+    'click',
+    function (e) {
+      if (!e.target.closest('.adv-light')) hide();
+    },
+    true
+  );
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') hide();
   });
 
   // A new window size hangs the lights again, and puts a photo that is out back beside its light

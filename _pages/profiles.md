@@ -14,10 +14,13 @@ lab_photos:
   - { src: lab_4.jpg, w: 1400, h: 1050, alt: "Presenting a poster to visitors at a conference" }
   - { src: lab_5.jpg, w: 1400, h: 1330, alt: "Lab lunch outdoors with pizza" }
   - { src: lab_6.jpg, w: 1400, h: 1050, alt: "Explaining a poster at a conference" }
+  - { src: lab_7.png, w: 1200, h: 900, alt: "Lab get-together in a living room, with drinks and a salad on the table" }
 dog_photos: # after the lab photos, as "Lab Mascot"
   - { src: dina_1.jpg, w: 900, h: 1200, alt: "Dina, a black curly-haired dog, sitting on the boardwalk at sunset" }
   - { src: dina_2.jpg, w: 901, h: 1200, alt: "Dina standing on her hind legs, holding paws with a lab member" }
   - { src: dina_3.jpg, w: 1600, h: 899, alt: "Dina stretched out between a couch and a bench" }
+  - { src: dina_4.png, w: 900, h: 1200, alt: "Dina running through the shallow water at sunset, another dog behind her" }
+  - { src: dina_5.png, w: 900, h: 1200, alt: "Dina in a blue party hat, beside a light brown dog in a matching one" }
 ---
 
 <!-- Names grouped by role, under a bar with the role's name: each core lab member with a small photo and their bio beside
@@ -25,9 +28,9 @@ dog_photos: # after the lab photos, as "Lab Mascot"
 {% capture lab_adventures %}
   <!-- Lab Adventures: a string of Christmas lights hung straight down either side of the box (on windows wide enough to have room
        there), "Lab Adventures" written into the left one's cable, with a tiny light for each photo (Dina's too).
-       Clicking a light shows its photo beside it, and clicking the light again puts it away; on narrower windows the
-       lights are a row here, under the heading, and the photo shows under them (assets/js/lab-adventures.js hangs the
-       cable and the lights) -->
+       Clicking a light shows its photo beside it, and a click anywhere puts it away; on narrower windows the lights are a
+       row here, under the heading, and the photo shows under them (assets/js/lab-adventures.js hangs the cable and the
+       lights) -->
   <section class="lab-adventures" aria-labelledby="lab-adventures">
     <h2 class="section-bar" id="lab-adventures">Lab Adventures</h2>
     {% assign photos = page.lab_photos | concat: page.dog_photos %}
