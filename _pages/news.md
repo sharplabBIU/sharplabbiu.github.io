@@ -13,9 +13,9 @@ boards:
     color: "#7fd0ff"
     items:
       - year: 2026
-        main: Delaying planning with cognitive maps
-        url: https://osf.io/preprints/psyarxiv/8ubct_v1
-        journal: Psychological Science (accepted)
+        main: Humans adaptively delay planning using cognitive maps
+        url: https://journals.sagepub.com/doi/10.1177/09567976261508789
+        journal: Psychological Science
       - year: 2026
         main: Reinforcement learning and repetitive negative thinking
         url: https://osf.io/preprints/psyarxiv/cu46a_v1
