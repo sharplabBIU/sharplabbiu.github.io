@@ -18,7 +18,7 @@ nav_order: 4
         <p>
           Planning is powerful but costly, so efficient decision makers must decide when and how to plan. One route is timing: in two
           preregistered studies, people learned to defer planning until it was needed, guided by a cognitive map of the task rather than by trial
-          and error (<a href="https://osf.io/preprints/psyarxiv/8ubct_v1">Sharp &amp; Eldar</a>). Another route is direction: people adaptively
+          and error (<a href="https://journals.sagepub.com/doi/10.1177/09567976261508789">Sharp &amp; Eldar, <em>Psychological Science</em></a>). Another route is direction: people adaptively
           plan forward from where they are or backward from their goals, choosing whichever predictive representation is more efficient in a given
           environment (<a href="https://doi.org/10.1038/s41562-024-01930-8">Sharp &amp; Eldar, <em>Nature Human Behaviour</em></a>). Ongoing work
           extends this to healthy aging and anxiety.
