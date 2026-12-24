@@ -1,8 +1,8 @@
 # Google Scholar citation counts, keyed by Scholar article id (google_scholar_id in the .bib files).
 # Updated automatically by .github/workflows/update-citations.yml via bin/update_citations.py.
-updated: 2026-12-22
+updated: 2026-12-24
 counts:
-  'MAUkC_7iAq8C': 364
+  'MAUkC_7iAq8C': 357
   'u5HHmVD_uO8C': 227
   '1taIhTC69MYC': 117
   'kw52XkFRtyQC': 66
